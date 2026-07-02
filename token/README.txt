@@ -1,1 +1,1 @@
-change folder name token1=token and The token.json file will be generated automatically after the first successful OAuth authentication.
+ The token.json file will be generated automatically after the first successful OAuth authentication.
